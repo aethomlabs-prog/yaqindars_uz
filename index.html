@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#1E6FD9">
+<title>YaqinDars — Uyingga yaqin dars</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Nunito:wght@800;900&display=swap">
+<style>
+*{margin:0;padding:0;box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+body{font-family:Inter,system-ui,sans-serif;background:#F4F6FA;color:#14213D}
+main{max-width:420px;margin:auto;padding:calc(12px + env(safe-area-inset-top)) 14px calc(24px + env(safe-area-inset-bottom))}
+header{background:#1E6FD9;color:#fff;border-radius:28px;padding:34px 22px 30px;text-align:center}
+.mark{width:92px;display:block;margin:0 auto 14px}
+h1,h2,b,.btn{font-family:Nunito,Inter,system-ui,sans-serif}
+h1{font-size:40px;font-weight:900;letter-spacing:-1px}
+.slogan{font-size:17px;font-weight:500;margin-top:4px}
+.about{background:#fff;border-radius:22px;padding:20px;margin:12px 0}
+h2{font-size:20px;font-weight:900;color:#0F3D7A;margin-bottom:8px}
+p.text{font-size:15px;line-height:1.55;color:#5B6577}
+.row{display:flex;align-items:center;gap:14px;padding:12px;margin-bottom:10px;background:#fff;border-radius:20px;color:inherit;text-decoration:none}
+i{display:grid;place-items:center;width:52px;height:52px;border-radius:16px;background:#1E6FD9;color:#fff;flex:none}
+i svg{width:28px;height:28px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.row div{flex:1;min-width:0}
+b{display:block;font-size:17px;font-weight:800;color:#0F3D7A}
+.row span{font-size:14px;color:#5B6577}
+em{width:9px;height:9px;margin-right:10px;border:solid #1E6FD9;border-width:2.5px 2.5px 0 0;transform:rotate(45deg)}
+.btn{display:block;text-align:center;padding:18px;margin-top:4px;border-radius:18px;background:#1E6FD9;color:#fff;font-size:17px;font-weight:800;text-decoration:none}
+a:active{opacity:.75}
+/* bitta oynaga sig'dirish: hamma o'lcham ekran balandligiga bog'liq */
+html,body{height:100%;overflow:hidden}
+main{--u:min(1.22vh,10px,2.28vw);height:100vh;height:100dvh;display:flex;flex-direction:column;justify-content:center;gap:calc(var(--u)*1.2);padding:max(8px,env(safe-area-inset-top)) 12px max(8px,env(safe-area-inset-bottom))}
+header{padding:calc(var(--u)*2) 16px;border-radius:calc(var(--u)*3)}
+.mark{width:calc(var(--u)*7);margin-bottom:calc(var(--u)*.6)}
+h1{font-size:calc(var(--u)*4.2);line-height:1.15}
+.slogan{font-size:calc(var(--u)*1.9);margin:0}
+.about{margin:0;padding:calc(var(--u)*1.600) 16px;border-radius:calc(var(--u)*2.4)}
+h2{font-size:calc(var(--u)*2.2);margin-bottom:calc(var(--u)*.5)}
+p.text{font-size:calc(var(--u)*1.7);line-height:1.45}
+nav{display:grid;gap:calc(var(--u)*1)}
+.row{margin:0;padding:calc(var(--u)*1.100) 12px;border-radius:calc(var(--u)*2.2)}
+i{width:calc(var(--u)*5.600);height:calc(var(--u)*5.600);border-radius:calc(var(--u)*1.600)}
+i svg{width:58%;height:58%}
+b{font-size:calc(var(--u)*2.1)}
+.row span{font-size:calc(var(--u)*1.7);display:block}
+.btn{margin:0;padding:calc(var(--u)*1.900);border-radius:calc(var(--u)*2.2);font-size:calc(var(--u)*2.1)}
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <svg class="mark" viewBox="200 175 232 312" aria-hidden="true"><path fill="#fff" d="M319.500 181C257 181 206 231 206 294c0 25 8 47 24 69l89.500 120L409 363c16-22 24-44 24-69 0-63-51-113-113.500-113z"/><circle cx="319.500" cy="294" r="73" fill="#1E6FD9"/><path fill="#fff" d="M274 269c15-6 29-4 43 5v53c-14-9-28-10-43-4zM366 269c-15-6-29-4-43 5v53c14-9 28-10 43-4z"/><circle cx="401" cy="213" r="32" fill="#1E6FD9"/><circle cx="401" cy="213" r="22" fill="#22B573"/></svg>
+    <h1>YaqinDars</h1>
+    <p class="slogan">Uyingga yaqin dars</p>
+  </header>
+  <section class="about">
+    <h2>Biz kimmiz</h2>
+    <p class="text">YaqinDars — ota-onalar va o‘quvchilarga uyiga yaqin o‘quv markazi, to‘garak va repetitorni 5 daqiqada topishga yordam beradigan jonli xarita. O‘quv markazlariga esa guruhlaridagi bo‘sh o‘rinlarni to‘ldirishda yordam beradi.</p>
+  </section>
+  <nav>
+    <a class="row" href="https://t.me/yaqindars_uz" target="_blank" rel="noopener"><i><svg viewBox="0 0 24 24"><path d="M3 10v4l3 1 12 5V4L6 9zM7 15l1 5h3l-1-4M21 9v6"/></svg></i><div><b>Telegram kanal</b><span>@yaqindars_uz</span></div><em></em></a>
+    <a class="row" href="https://t.me/yaqindars_bot" target="_blank" rel="noopener"><i><svg viewBox="0 0 24 24"><rect x="4" y="8" width="16" height="12" rx="4"/><path d="M12 8V4M9 13v1M15 13v1M10 17h4M2 13v3M22 13v3"/></svg></i><div><b>Telegram bot</b><span>@yaqindars_bot</span></div><em></em></a>
+    <a class="row" href="https://t.me/nozimjons" target="_blank" rel="noopener"><i><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg></i><div><b>Admin</b><span>@nozimjons</span></div><em></em></a>
+  </nav>
+  <a class="btn" href="https://t.me/yaqindars_bot" target="_blank" rel="noopener">Botni ochish</a>
+</main>
+</body>
+</html>
